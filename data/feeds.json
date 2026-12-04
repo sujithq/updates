@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T03:39:26.658599+00:00",
+  "lastUpdated": "2026-12-04T14:08:07.157342+00:00",
   "totalArticles": 1072,
   "articles": [
     {
@@ -11,6 +11,28 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only/ba-p/4577961",
+      "published": "2026-12-04T10:16:01+00:00",
+      "summary": "By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard peering has one firm rule: the...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "amitmishra",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurenetworkingblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "published": "2026-12-04T09:57:29+00:00",
+      "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -375,17 +397,6 @@
       "author": "SriAishwaryaMasina",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "pull_request_target enforcement begins December 2",
-      "link": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
-      "published": "2026-12-02T13:44:10+00:00",
-      "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "v1.17.3",
@@ -8462,17 +8473,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "Advertised gateway prefixes in Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/advertised-gateway-prefixes-in-azure/ba-p/4550940",
-      "published": "2026-08-28T20:09:00+00:00",
-      "summary": "Introduction Large Azure hub-and-spoke environments can advertise a significant number of routes toward on-premises networks. By default, Azure VPN Gateway and ExpressRoute Gateway advertise the address spaces of the hub virtual network and the address spaces of peered spoke virtual networks that...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "erikbailey",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurenetworkingblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Kubernetes v1.37: Pod Certificates and Cluster Trust Bundles",
       "link": "https://kubernetes.io/blog/2026/08/28/kubernetes-v1-37-pod-certificates-and-cluster-trust-bundles/",
       "published": "2026-08-28T18:30:00+00:00",
@@ -11795,5 +11795,5 @@
       "sourceType": "techcommunity"
     }
   ],
-  "summary": "Today’s main themes are observability and developer workflow improvements across Azure and GitHub. Azure announced that the Azure Monitor pipeline can now act as a managed OpenTelemetry collector, simplifying telemetry collection and routing for OpenTelemetry-based observability on Azure, while GitHub made server-to-server authentication for GitHub Copilot generally available, enabling tighter enterprise and service-to-service integrations.\n\nGitHub also updated the pull request Overview experience to better surface comments and reviews, aiming to streamline code review workflows and make collaboration feedback easier to track."
+  "summary": "Today’s Azure/GitHub posts focused on modernizing cloud connectivity, observability, and developer workflows. Azure highlighted **IPv6-only VNet peering** as a way to connect **VNets with overlapping IPv4 ranges**, and announced that the **Azure Monitor pipeline** can now act as a **managed OpenTelemetry collector**, simplifying telemetry ingestion and routing.\n\nOn the developer side, GitHub announced **general availability of Copilot server-to-server authentication**, making enterprise integrations easier, and shipped **CodeQL 2.27.5/6** with improved analysis precision plus an updated bundled **JDK**. GitHub also refreshed the **pull request Overview** experience to better surface **comments and reviews**, signaling continued investment in code review usability."
 }
