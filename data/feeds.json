@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T14:08:07.157342+00:00",
+  "lastUpdated": "2026-12-04T22:14:42.030495+00:00",
   "totalArticles": 1072,
   "articles": [
     {
@@ -11,6 +11,28 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "published": "2026-12-04T20:53:47+00:00",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Repository code coverage view is now in public preview",
+      "link": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "published": "2026-12-04T18:06:45+00:00",
+      "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -363,28 +385,6 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
-      "sourceType": "rss"
-    },
-    {
-      "title": "Billing usage report API limited to the past 24 months",
-      "link": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
-      "published": "2026-12-02T16:31:54+00:00",
-      "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
-    },
-    {
-      "title": "Usage reports now include a user ID column",
-      "link": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
-      "published": "2026-12-02T16:07:21+00:00",
-      "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us… The post Usage reports now include a user ID column appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -11794,6 +11794,5 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ],
-  "summary": "Today’s Azure/GitHub posts focused on modernizing cloud connectivity, observability, and developer workflows. Azure highlighted **IPv6-only VNet peering** as a way to connect **VNets with overlapping IPv4 ranges**, and announced that the **Azure Monitor pipeline** can now act as a **managed OpenTelemetry collector**, simplifying telemetry ingestion and routing.\n\nOn the developer side, GitHub announced **general availability of Copilot server-to-server authentication**, making enterprise integrations easier, and shipped **CodeQL 2.27.5/6** with improved analysis precision plus an updated bundled **JDK**. GitHub also refreshed the **pull request Overview** experience to better surface **comments and reviews**, signaling continued investment in code review usability."
+  ]
 }
