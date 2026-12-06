@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T04:25:19.268232+00:00",
+  "lastUpdated": "2026-12-06T14:46:03.651926+00:00",
   "totalArticles": 1071,
   "articles": [
     {
@@ -12,6 +12,28 @@
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
       "sourceType": "rss"
+    },
+    {
+      "title": "Azure Monitor Ingestion ID for OpenTelemetry is now generally available",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally/ba-p/4576683",
+      "published": "2026-12-06T10:47:13+00:00",
+      "summary": "Today we're announcing the general availability of the Azure Monitor Ingestion ID. You can now send OpenTelemetry Protocol (OTLP) data straight to Azure Monitor from browsers, mobile apps, IoT devices and AI coding agents, with no Microsoft Entra ID setup, tokens or forwarding service. Why it...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "kelvinamenya",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureobservabilityblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Infra Know-How in Natural Language: Building a Secure, Governed Agentic Smart Meter Platform with AI",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/infra-know-how-in-natural-language-building-a-secure-governed/ba-p/4579536",
+      "published": "2026-12-06T00:04:37+00:00",
+      "summary": "Introduction When people talk about AI-driven development (using generative AI to write code), the focus is usually on quickly building app screens or APIs. But running an enterprise system in a production-like way also requires a set of \"unglamorous but non-negotiable\" design decisions, such as:...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "akkoike",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
+      "sourceType": "techcommunity"
     },
     {
       "title": "Billing contact email verification is now available",
@@ -6801,17 +6823,6 @@
       "sourceType": "techcommunity"
     },
     {
-      "title": "Beyond Hub-and-Spoke: Routable and Non-Advertised Azure Networks",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/beyond-hub-and-spoke-routable-and-non-advertised-azure-networks/ba-p/4553044",
-      "published": "2026-10-22T12:19:59+00:00",
-      "summary": "Why Enterprise Azure Networking Needs to Evolve Hub-and-spoke remains a common foundation for enterprise Azure networking. The hub provides shared transit, hybrid connectivity, DNS, and security services, while spokes host application and platform workloads. A conventional design allocates each...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Sunip",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "v1.17.0",
       "link": "https://github.com/hashicorp/terraform/releases/tag/v1.17.0",
       "published": "2026-10-22T09:46:11+00:00",
@@ -8602,17 +8613,6 @@
       "blogId": "azurevirtualdesktopblog",
       "author": "TomHickling",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurevirtualdesktopblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "From Detection to Action: Extending Azure Monitor Issues with Action Groups",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/from-detection-to-action-extending-azure-monitor-issues-with/ba-p/4548416",
-      "published": "2026-08-20T11:54:02+00:00",
-      "summary": "When the Azure Copilot Observability Agent detects a problem, correlates related alerts, investigates and creates an Azure Monitor issue, it does more than identify what happened. It creates a durable record that brings together investigation findings, severity, impacted resources, and recommended...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "ronitauber",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureobservabilityblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -11783,5 +11783,6 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ]
+  ],
+  "summary": "Today’s Azure blog highlights two themes: stronger observability and AI-driven infrastructure operations. Microsoft announced general availability of the Azure Monitor Ingestion endpoint/ID support for OpenTelemetry, making it easier to send OTel telemetry into Azure Monitor using standardized instrumentation and ingestion workflows.\n\nThe second post focuses on an AI-powered, secure smart meter platform built on Azure Infrastructure, showing how natural-language, agentic workflows can help teams manage infrastructure while maintaining governance and security. It emphasizes combining AI agents with governed cloud architecture for utility-style operational data scenarios."
 }
