@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T22:07:57.630691+00:00",
+  "lastUpdated": "2026-12-07T04:47:12.939280+00:00",
   "totalArticles": 1071,
   "articles": [
     {
@@ -12,17 +12,6 @@
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
       "sourceType": "rss"
-    },
-    {
-      "title": "Building Deterministic AI Agents for Azure Infrastructure Operations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-deterministic-ai-agents-for-azure-infrastructure/ba-p/4570621",
-      "published": "2026-12-06T18:27:29+00:00",
-      "summary": "AI agents are increasingly being introduced into cloud operations. They can interpret natural-language requests, analyze infrastructure state, correlate information, recommend remediation, and invoke operational tools. But infrastructure automation has a different risk profile from many...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "siddhigupta",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
-      "sourceType": "techcommunity"
     },
     {
       "title": "Azure Monitor Ingestion ID for OpenTelemetry is now generally available",
@@ -6493,6 +6482,17 @@
       "sourceType": "rss"
     },
     {
+      "title": "Building Secure, Ephemeral GitHub Actions Runners on Azure Container Apps",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-secure-ephemeral-github-actions-runners-on-azure/ba-p/4569209",
+      "published": "2026-11-01T07:35:00+00:00",
+      "summary": "A practical architecture using KEDA autoscaling, GitHub App authentication, private Key Vault access, Microsoft Container Registry, and GitHub OIDC Implementation guide and field learnings What this architecture delivers · A repository-scoped runner that exists only for one workflow · Automatic...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "ibrahimbaig",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
       "title": "Everything released in October 2026 for Azure Developer CLI",
       "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-october-2026/",
       "published": "2026-10-30T19:02:14+00:00",
@@ -11783,6 +11783,5 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ],
-  "summary": "Today’s Azure posts focused on operationalizing AI and observability in production infrastructure. Azure highlighted deterministic AI agents for infrastructure operations and a secure, governed natural-language “agentic” smart meter platform—both emphasizing controlled, policy-aware use of AI for real-world ops workflows—while also announcing general availability of the Azure Monitor Ingestion ID for OpenTelemetry, improving standardized telemetry ingestion into Azure Monitor.\n\nThe key technologies called out were Azure Infrastructure, Azure Monitor, OpenTelemetry, and agentic AI patterns for governed automation and natural-language interaction with infrastructure and energy data."
+  ]
 }
