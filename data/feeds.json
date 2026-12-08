@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T05:50:42.191091+00:00",
-  "totalArticles": 1071,
+  "lastUpdated": "2026-12-08T17:17:55.022667+00:00",
+  "totalArticles": 1072,
   "articles": [
     {
       "title": "Visual Studio Code 1.150 (Insiders)",
@@ -12,6 +12,105 @@
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
       "sourceType": "rss"
+    },
+    {
+      "title": "Path to Production for Agents: A Practical Framework for Scaling AI Agents with Confidence",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/path-to-production-for-agents-a-practical-framework-for-scaling/ba-p/4578678",
+      "published": "2026-12-08T17:08:39+00:00",
+      "summary": "Across every industry, I am seeing the same pattern: teams can build impressive AI agent pilots quickly, but many struggle to operationalize those agents in production, at scale. Deploying one agent in production may be a cumbersome journey, but what about when you have many more agents in your...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "adbalasa",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearchitectureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+      "published": "2026-12-08T17:08:14+00:00",
+      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Yagneswari",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearchitectureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Search, Wrap, Fetch: Three Ways to Connect an Agent to the Web",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/search-wrap-fetch-three-ways-to-connect-an-agent-to-the-web/ba-p/4578897",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Introduction Sooner or later, most agents need the internet. They need today's news, the latest product docs or a regulator's newest guidance. In Microsoft Foundry there's more than one way to give an agent that access. Web IQ, Foundry Web search and the harness Web tool all \"go to the web,\" but...",
+      "blog": "Azure AI Foundry Blog",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "OlivierB123",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Episode 3: Extended Security Updates for Windows Server 2016 with Azure Arc | The Azure Arc Check-In",
+      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/episode-3-extended-security-updates-for-windows-server-2016-with/ba-p/4578839",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "Once a month the Azure Arc team will release an episode covering a variety of topics. To request a topic or view additional episodes, please visit: aka.ms/the-azure-arc-check-in Scenario: Imagine your organization still runs Windows Server 2016 across on-premises datacenters and AWS. Windows Server...",
+      "blog": "Azure Arc",
+      "blogId": "azurearcblog",
+      "author": "Mason_Torres",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearcblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Transaction State Conversion: SAP ASE to Azure SQL",
+      "link": "https://techcommunity.microsoft.com/t5/modernization-best-practices-and/transaction-state-conversion-sap-ase-to-azure-sql/ba-p/4562162",
+      "published": "2026-12-08T15:45:07+00:00",
+      "summary": "Introduction Organizations migrating from SAP Adaptive Server Enterprise (ASE) to Azure SQL often encounter proprietary transaction-handling constructs with no direct one-to-one equivalents. One common example is @@transtate, a session-level global variable that legacy stored procedures use to...",
+      "blog": "Modernization Best Practices Blog",
+      "blogId": "modernizationbestpracticesblog",
+      "author": "saikat_dey",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "link": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+      "published": "2026-12-08T14:34:28+00:00",
+      "summary": "Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026....",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Muzz Imam",
+      "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "How I use GitHub Spec Kit to design Azure Terraform modules: from spec to a tested module factory",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/how-i-use-github-spec-kit-to-design-azure-terraform-modules-from/ba-p/4579963",
+      "published": "2026-12-08T10:41:24+00:00",
+      "summary": "A step-by-step guide with a worked example, the checks that caught real bugs, and the release gate I use before any module ships. Most cloud engineers know Terraform. Fewer have tried Spec Kit, the tool that most improved how I build Terraform with AI. So I'll start there. What is Spec Kit? You...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "VenuPentyala",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Across tenant boundaries: Agent collaboration with A2A and OAuth",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/across-tenant-boundaries-agent-collaboration-with-a2a-and-oauth/ba-p/4578623",
+      "published": "2026-12-08T10:26:03+00:00",
+      "summary": "An agent doesn't always live in the tenant that needs it. In this proof of concept, we connected two Microsoft Foundry agents across that boundary using Agent2Agent (A2A) and OAuth. The remote call worked, but the access decisions around it were just as important. The specialist already had its...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "pranav_pratik",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azuredevcommunityblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Which Azure VM should you run OpenFOAM on? A benchmark-backed guide",
+      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/which-azure-vm-should-you-run-openfoam-on-a-benchmark-backed/ba-p/4580265",
+      "published": "2026-12-08T09:48:42+00:00",
+      "summary": "The short version: HBv5 is the throughput leader at equal node count. On four nodes, tuned HBv5 runs delivered 2.21x the throughput of tuned HBv4 runs on the 350M case and 2.35x on the 568M case. Two HBv5 nodes beat four HBv4 nodes on the 350M case by 1.48x. HBv4 scales cleanly. With fixed...",
+      "blog": "High Performance Computing",
+      "blogId": "azurehighperformancecomputingblog",
+      "author": "Hugo_Meiland",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurehighperformancecomputingblog&page.size=50",
+      "sourceType": "techcommunity"
     },
     {
       "title": "How to Troubleshoot Azure Functions Blob Trigger Issues",
@@ -66,17 +165,6 @@
       "blogId": "azure-ai-foundry-blog",
       "author": "paggarwal",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
-      "published": "2026-12-07T21:53:34+00:00",
-      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Yagneswari",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearchitectureblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -2423,17 +2511,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "FinOps in Microsoft Foundry: see your token spend, hit your quality bar for less, and set limits",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/finops-in-microsoft-foundry-see-your-token-spend-hit-your/ba-p/4570010",
-      "published": "2026-11-19T21:57:16+00:00",
-      "summary": "Co-authored by Avinav Jami and Bhuwan Sahni An end-to-end walkthrough of FinOps for AI in Microsoft Foundry: plan what an agent should cost, see where the spend goes, find out why it changed, hit your quality bar for less, and set limits. Most AI agents reach production the same way. A proof of...",
-      "blog": "Azure AI Foundry Blog",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Kosti",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Live technical training, wherever you are: A VSLive! benefit for Visual Studio subscribers",
       "link": "https://devblogs.microsoft.com/visualstudio/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers/",
       "published": "2026-11-19T21:30:48+00:00",
@@ -2870,17 +2947,6 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Rong Lu",
-      "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
-      "sourceType": "rss"
-    },
-    {
-      "title": "What’s new in Foundry Agent Service at Ignite 2026",
-      "link": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
-      "published": "2026-11-18T17:00:28+00:00",
-      "summary": "Your customers don’t judge agents by how well they demo. They judge them by whether the work gets done: the case resolved, the report delivered, the follow-up sent. That takes more than a model. It takes the right context and tools, a runtime that holds up under real demand, and a way to keep...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Jeff",
       "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
       "sourceType": "rss"
     },
@@ -6185,17 +6251,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "Repairs and Renovation Should Not Compete Blindly for the Same Capacity",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/repairs-and-renovation-should-not-compete-blindly-for-the-same/ba-p/4571312",
-      "published": "2026-11-07T16:06:48+00:00",
-      "summary": "Consider an illustrative ground-floor apartment in a 1960s portiekflat, a Dutch walk-up apartment building. In February, the tenant reports a back door that sticks and lets in drafts. A repair contractor adjusts the frame and orders a part; a second visit in March installs it. In April, another...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearchitectureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Announcing Live Migration for Confidential Computing",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/announcing-live-migration-for-confidential-computing/ba-p/4524558",
       "published": "2026-11-06T20:40:50+00:00",
@@ -6379,17 +6434,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "Prakhar-Sharma",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Implementing Traefik as an Ingress Controller on Azure Kubernetes Service (AKS)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/implementing-traefik-as-an-ingress-controller-on-azure/ba-p/4570088",
-      "published": "2026-11-04T06:49:05+00:00",
-      "summary": "Prerequisites Before starting the implementation, ensure you have: An existing Azure Kubernetes Service (AKS) cluster with a user node pool available for ingress workloads. kubectl configured with access to the AKS cluster. Helm 3 installed and access to the Traefik Helm repository. Permissions to...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Shivani650",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
       "sourceType": "techcommunity"
     },
@@ -7010,17 +7054,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "Advancing sovereign AI with Foundry Local and Azure Local",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/advancing-sovereign-ai-with-foundry-local-and-azure-local/ba-p/4566144",
-      "published": "2026-10-20T11:40:28+00:00",
-      "summary": "The next chapter of AI is about more than powerful models. It’s about bringing AI closer to the data, applications, and systems that organizations depend on every day. For governments, regulated industries, and organizations operating critical infrastructure, this means making AI accessible in...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "insagiv",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearcblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Secure Sensitive AI on Azure Confidential Computing with NVIDIA and Protopia",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/secure-sensitive-ai-on-azure-confidential-computing-with-nvidia/ba-p/4565932",
       "published": "2026-10-19T19:52:15+00:00",
@@ -7150,17 +7183,6 @@
       "blogId": "azurecompute",
       "author": "HilaryWang",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurecompute&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "From Chat to Decisions: Bringing SLMs into Application Logic with Microsoft Olive and ONNX",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/from-chat-to-decisions-bringing-slms-into-application-logic-with/ba-p/4559310",
-      "published": "2026-10-15T11:08:04+00:00",
-      "summary": "1. Why Jev Matters: Accelerating the Next Action, Not Just the Next Reply Let us return to the automated ordering scenario we have been exploring. A customer says, “I’ll have a combo, but make the drink not too sweet.” A conversational model can produce a friendly response. For the ordering...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kinfey",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azuredevcommunityblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -9881,17 +9903,6 @@
       "sourceType": "techcommunity"
     },
     {
-      "title": "Real-Time Simulation with Ansys Discovery on Azure AMD Radeon V710 GPUs",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/real-time-simulation-with-ansys-discovery-on-azure-amd-radeon/ba-p/4527323",
-      "published": "2026-06-11T14:09:17+00:00",
-      "summary": "Overview of Synopsys-Ansys Discovery Ansys Discovery is an interactive engineering application that unifies 3D geometry modeling, real‑time simulation, and visual analysis into a single, immersive workspace. It is purpose‑built to accelerate early‑stage engineering exploration while maintaining...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "Sunita_AZ0708",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurehighperformancecomputingblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Announcing Azure Linux 4.0: Purpose-Built for Azure, Now in Public Preview",
       "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/announcing-azure-linux-4-0-purpose-built-for-azure-now-in-public/ba-p/4524267",
       "published": "2026-06-10T20:56:42+00:00",
@@ -11784,5 +11795,5 @@
       "sourceType": "techcommunity"
     }
   ],
-  "summary": "Today’s Azure posts focused on reliability and modernization across app services, storage, and hybrid operations. Microsoft highlighted guidance for diagnosing Azure Functions Blob Trigger problems, urged Azure Static Web Apps customers to move managed Functions from v3 to v4, and expanded Azure SRE Agent support to hybrid/on-premises environments for broader operational coverage.\n\nOn the infrastructure side, Azure Storage announced the public preview of Azure Elastic SAN Next Generation, emphasizing mission-critical performance and cloud-native scale for demanding workloads. Overall, the key themes were troubleshooting serverless apps, platform version upgrades, hybrid SRE automation, and higher-performance storage."
+  "summary": "Today’s Azure posts centered on operationalizing AI agents for production: Azure Architecture published two practical frameworks focused on moving from agent ROI to value realization, while Azure AI Foundry and the Azure Dev Community covered concrete integration patterns like web-connected agents (“search, wrap, fetch”), hosted coding agents in Microsoft Foundry, and cross-tenant agent collaboration using A2A and OAuth. Another strong theme was cloud modernization and platform engineering, including SAP ASE-to-Azure SQL transaction state conversion, GitHub Spec Kit for designing Azure Terraform modules, and Azure SRE Agent support for hybrid/on-premises environments.\n\nOn the infrastructure side, Microsoft highlighted Azure Arc–based Extended Security Updates for Windows Server 2016, the public preview of Azure Elastic SAN Next Generation for mission-critical performance, and an HPC benchmark guide for running OpenFOAM on Azure VMs. App platform updates included troubleshooting Azure Functions Blob Trigger issues and a push to upgrade Azure Static Web Apps managed Functions from v3 to v4."
 }
