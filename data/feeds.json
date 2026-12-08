@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T17:40:12.642121+00:00",
+  "lastUpdated": "2026-12-08T05:50:42.191091+00:00",
   "totalArticles": 1071,
   "articles": [
     {
@@ -11,6 +11,149 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "How to Troubleshoot Azure Functions Blob Trigger Issues",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/how-to-troubleshoot-azure-functions-blob-trigger-issues/ba-p/4579887",
+      "published": "2026-12-08T03:21:45+00:00",
+      "summary": "Overview Azure Functions Blob Trigger allows you to execute a function automatically when a new or updated blob is detected in an Azure Storage container. It is one of the most widely used triggers in event-driven architectures — powering file processing pipelines, image transformations, data...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "vikasgupta5",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Azure SRE Agent works for hybrid (on-premises) environments",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-works-for-hybrid-on-premises-environments/ba-p/4580108",
+      "published": "2026-12-08T01:56:27+00:00",
+      "summary": "Introduction In the last few months, we’ve spent a lot of time talking with customers. What we have learnt is that many customers are either migrating to the cloud or maintaining their on-premises assets that they need to manage, and they wonder if Azure SRE Agent can be used only for Azure. Simply...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "MichimuneKohno",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-elastic-san-next-generation-public-preview-mission/ba-p/4573949",
+      "published": "2026-12-08T01:06:37+00:00",
+      "summary": "Mission-critical workloads such as I/O intensive transactional databases demand consistent high performance and predictable low latency. Cloud-native platforms running stateful applications, vector databases, and fast-growing fleets of AI agent environments need persistent storage that can scale...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "Kiran_Cherukuwada",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurestorageblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Update Azure Static Web Apps managed Functions v3 to Functions v4",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/update-azure-static-web-apps-managed-functions-v3-to-functions/ba-p/4580100",
+      "published": "2026-12-08T00:28:07+00:00",
+      "summary": "Azure Functions runtime v3 is a retired runtime. Azure Static Web Apps using Managed Functions APIs that still use Functions v3 should update to Functions v4. To avoid service disruption, migrate your app to the v4 runtime. Recommended action 1. Review the migration guidance to Migrate apps from...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "jeffmartinez",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size/ba-p/4575343",
+      "published": "2026-12-07T22:15:00+00:00",
+      "summary": "Introduction Many AI workflows end with the same request: \"Give this item a score.\" A priority, a risk level, a quality grade, an effort estimate. The model reads something, and you need a number or a label back. Take work estimation. Requirements for a piece of work arrive, and each one needs an...",
+      "blog": "Azure AI Foundry Blog",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "paggarwal",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+      "published": "2026-12-07T21:53:34+00:00",
+      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Yagneswari",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearchitectureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Hosted agents on your own AKS cluster, in public preview",
+      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+      "published": "2026-12-07T21:32:38+00:00",
+      "summary": "Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it works and how to get started. The post...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Muzz Imam",
+      "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Foundry in 30 Minutes: From Zero to Your First Tool-Using Agent",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-in-30-minutes-from-zero-to-your-first-tool-using-agent/ba-p/4578706",
+      "published": "2026-12-07T20:36:49+00:00",
+      "summary": "Microsoft Foundry has a lot of doors: a portal, SDKs, a CLI, a model catalog, agents, tools, evaluations. If you are new, it is hard to know where to start. This post takes one path, start to finish, in about 30 minutes. You will create a project, deploy a model, build your first agent, and give it...",
+      "blog": "Azure AI Foundry Blog",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "bhavyasriy",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "More precise scanning, simpler protection: What’s new in Microsoft Defender for Storage",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/more-precise-scanning-simpler-protection-what-s-new-in-microsoft/ba-p/4579978",
+      "published": "2026-12-07T20:26:19+00:00",
+      "summary": "Data in Azure Blob Storage and Azure Files is growing rapidly, fueled by AI workloads, analytics, file sharing, backups, and an increasing variety of data sources. With that growth comes an evolving threat landscape. As data grows, so does the need to stay vigilant against evolving threats. The AI...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "jeffpatt",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurestorageblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+      "link": "https://azure.microsoft.com/updates?id=582748",
+      "published": "2026-12-07T18:20:41+00:00",
+      "summary": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo",
+      "blog": "Azure Updates",
+      "blogId": "azureupdates",
+      "author": "Microsoft",
+      "feedUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/",
+      "published": "2026-12-07T18:05:00+00:00",
+      "summary": "Follow a scanned book and a search query through Jellyfin 12 to see how a thin plugin and small, swappable .NET AI building blocks add semantic search to Jellyfin. The post Add semantic search to Jellyfin with the .NET AI stack appeared first on .NET Blog.",
+      "blog": ".NET",
+      "blogId": "dotnet",
+      "author": "Luis Quintanilla",
+      "feedUrl": "https://devblogs.microsoft.com/dotnet/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+      "link": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+      "published": "2026-12-07T18:02:11+00:00",
+      "summary": "Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition. The post Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Rena Liu",
+      "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+      "link": "https://azure.microsoft.com/updates?id=582502",
+      "published": "2026-12-07T17:34:29+00:00",
+      "summary": "Customers who meet the prerequisites can now open a support case with Databricks directly from their Azure Databricks workspace, using the Get support form. The feature is in Public Preview and is currently available in global Azure public regions only. T",
+      "blog": "Azure Updates",
+      "blogId": "azureupdates",
+      "author": "Microsoft",
+      "feedUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
       "sourceType": "rss"
     },
     {
@@ -1466,17 +1609,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size/ba-p/4575343",
-      "published": "2026-11-24T17:00:00+00:00",
-      "summary": "Introduction Many AI workflows end with the same request: \"Give this item a score.\" A priority, a risk level, a quality grade. The model reads something, and you need a number or a label back. Take support ticket triage. Tickets arrive all day, and each one needs an urgency level so the right ones...",
-      "blog": "Azure AI Foundry Blog",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "paggarwal",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
       "link": "https://azure.microsoft.com/updates?id=581483",
       "published": "2026-11-24T16:52:07+00:00",
@@ -2148,17 +2280,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-elastic-san-next-generation-public-preview-mission/ba-p/4573949",
-      "published": "2026-11-20T22:08:45+00:00",
-      "summary": "Mission-critical applications such as SAP HANA, Epic, and core transactional databases demand consistently high performance and predictable low latency. Cloud-native platforms running stateful applications, vector databases, and fast-growing fleets of AI agent environments need persistent storage...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "Kiran_Cherukuwada",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurestorageblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Advancing confidential computing with Intel TDX: more performance, more resiliency",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/advancing-confidential-computing-with-intel-tdx-more-performance/ba-p/4572307",
       "published": "2026-11-20T20:42:21+00:00",
@@ -2306,17 +2427,6 @@
       "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/finops-in-microsoft-foundry-see-your-token-spend-hit-your/ba-p/4570010",
       "published": "2026-11-19T21:57:16+00:00",
       "summary": "Co-authored by Avinav Jami and Bhuwan Sahni An end-to-end walkthrough of FinOps for AI in Microsoft Foundry: plan what an agent should cost, see where the spend goes, find out why it changed, hit your quality bar for less, and set limits. Most AI agents reach production the same way. A proof of...",
-      "blog": "Azure AI Foundry Blog",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Kosti",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Model router in Foundry Models: start in one line, route intelligently, evaluate cost and quality",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/model-router-in-foundry-models-start-in-one-line-route/ba-p/4573543",
-      "published": "2026-11-19T21:56:49+00:00",
-      "summary": "Co-authored by Miseon Park Build with model router from the agents you already use, steer requests when you need to, and evaluate cost and quality on your own workload. Here’s everything new since August. Teams that build with AI now face a new model decision every few weeks. Each new frontier or...",
       "blog": "Azure AI Foundry Blog",
       "blogId": "azure-ai-foundry-blog",
       "author": "Kosti",
@@ -2731,17 +2841,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "Public preview: OS-level dependency support via containers for Azure Functions Flex Consumption",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/public-preview-os-level-dependency-support-via-containers-for/ba-p/4572085",
-      "published": "2026-11-18T17:54:00+00:00",
-      "summary": "Your function needs Chromium to generate a PDF. Or GnuPG to encrypt data. Or a native Linux library that isn’t available in the managed execution environment. Until now, an OS-level dependency could require redesigning the application, moving part of the workload to another service, or selecting...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "madhurabharadwaj",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
       "link": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
       "published": "2026-11-18T17:00:54+00:00",
@@ -2782,17 +2881,6 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Jeff",
-      "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
-      "sourceType": "rss"
-    },
-    {
-      "title": "Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry",
-      "link": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/",
-      "published": "2026-11-18T17:00:18+00:00",
-      "summary": "Connecting one tool to one agent is not hard. The challenge is managing a useful set of tools and agentic capabilities across a fleet of production agents at scale. Every new agent shouldn’t require you to build the same integrations, copy the same instructions, and troubleshoot the same...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Linda Li, Nandini Muralidharan",
       "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
       "sourceType": "rss"
     },
@@ -2926,17 +3014,6 @@
       "blogId": "integrationsonazureblog",
       "author": "KrrishM",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=integrationsonazureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Managed connectors in Azure Functions are now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/managed-connectors-in-azure-functions-are-now-generally/ba-p/4574143",
-      "published": "2026-11-18T03:33:40+00:00",
-      "summary": "Today, we're announcing the general availability of managed connectors in Azure Functions, bringing managed connectivity to business systems directly into Azure Function apps and hosted skills. Modern applications rarely operate within a single system. Whether you're processing documents from...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "lily-ma",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -4909,28 +4986,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "[Launched] Generally Available: Azure Backup for Azure Cosmos DB",
-      "link": "https://azure.microsoft.com/updates?id=578044",
-      "published": "2026-11-17T20:00:32+00:00",
-      "summary": "Vaulted backups add an independent protection layer by storing immutable backup copies in an Azure Backup vault, isolated from the source Azure Cosmos DB account, and managed through Azure Backup. This update helps you meet a key requirement of many regul",
-      "blog": "Azure Updates",
-      "blogId": "azureupdates",
-      "author": "Microsoft",
-      "feedUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
-      "sourceType": "rss"
-    },
-    {
-      "title": "[Launched] Generally Available: Zone-redundant Next-gen GP tier in Azure SQL Managed Instance",
-      "link": "https://azure.microsoft.com/updates?id=578033",
-      "published": "2026-11-17T20:00:32+00:00",
-      "summary": "Zone redundancy for the Next-gen General Purpose service tier helps improve the resiliency of Azure SQL Managed Instance by distributing critical service components across availability zones. This update helps you protect applications against zonal failur",
-      "blog": "Azure Updates",
-      "blogId": "azureupdates",
-      "author": "Microsoft",
-      "feedUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
-      "sourceType": "rss"
-    },
-    {
       "title": "App Service Ignite 2026 Updates",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/app-service-ignite-2026-updates/ba-p/4572673",
       "published": "2026-11-17T20:00:00+00:00",
@@ -5093,17 +5148,6 @@
       "blogId": "azureinfrastructureblog",
       "author": "pangn",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Separating Compute in Azure Functions: Building for Scale, efficiency, and reliability.",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/separating-compute-in-azure-functions-building-for-scale/ba-p/4573977",
-      "published": "2026-11-17T19:36:35+00:00",
-      "summary": "As customers bring new workloads to Azure Functions, we continue to evolve the runtime to support them securely and at scale. Compute Separation is part of that work. We're revisiting how the host and language workers are deployed and managed to improve efficiency and reliability, and to enable new...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Fabio Cavalcante",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -5943,17 +5987,6 @@
       "sourceType": "techcommunity"
     },
     {
-      "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
-      "link": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
-      "published": "2026-11-11T18:24:28+00:00",
-      "summary": "Azure Content Understanding now supports the GPT-5.6, GPT-6, and GPT-6.1 model families, giving you more choices for document, text, speech, and video workflows. This adds to the existing set of supported models like the GPT-5 series. To help customers understand how to use this expanded set of...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Joe Filcik",
-      "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
-      "sourceType": "rss"
-    },
-    {
       "title": "Bring Your Own Model is now generally available in Visual Studio",
       "link": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
       "published": "2026-11-11T17:00:48+00:00",
@@ -6156,17 +6189,6 @@
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/repairs-and-renovation-should-not-compete-blindly-for-the-same/ba-p/4571312",
       "published": "2026-11-07T16:06:48+00:00",
       "summary": "Consider an illustrative ground-floor apartment in a 1960s portiekflat, a Dutch walk-up apartment building. In February, the tenant reports a back door that sticks and lets in drafts. A repair contractor adjusts the frame and orders a part; a second visit in March installs it. In April, another...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearchitectureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Dutch Social Housing Transformation: Smarter Repairs, Faster Renovations, Accountable Tech",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/dutch-social-housing-transformation-smarter-repairs-faster/ba-p/4571311",
-      "published": "2026-11-07T15:38:21+00:00",
-      "summary": "Picture an ordinary week at a Dutch housing association. A tenant reports bedroom mold for the third time, and the repair desk books a contractor to treat it. Across the office, the asset team is finalizing next year’s insulation and ventilation program for the same building. Each team acts...",
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "Jiri Binko",
@@ -6381,17 +6403,6 @@
       "author": "soniagupta",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurestorageblog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "Delivering Skills in NuGet packages",
-      "link": "https://devblogs.microsoft.com/dotnet/delivering-skills-in-nuget-packages/",
-      "published": "2026-11-03T19:00:14+00:00",
-      "summary": "Agent skills can be delivered in NuGet packages as a way to deliver up-to-date library documentation to models. The post Delivering Skills in NuGet packages appeared first on .NET Blog.",
-      "blog": ".NET",
-      "blogId": "dotnet",
-      "author": "Richard Lander",
-      "feedUrl": "https://devblogs.microsoft.com/dotnet/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "Sovereign controls for Oracle AI Database@Azure",
@@ -8789,17 +8800,6 @@
       "blogId": "microsoftsentinelblog",
       "author": "Robert_Moriarty",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoftsentinelblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Accelerate Inference on AKS with Azure Blob Storage and NVIDIA Dynamo",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/accelerate-inference-on-aks-with-azure-blob-storage-and-nvidia/ba-p/4543408",
-      "published": "2026-08-11T15:00:00+00:00",
-      "summary": "As agents generate more tokens and use longer context windows, AI platforms must reduce cost per token and optimize inference performance across every layer of the stack. With new native integrations between Azure Blob Storage and the NVIDIA Dynamo stack, users can now combine the scalability,...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "Vishnu Charan TJ",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurestorageblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -11784,5 +11784,5 @@
       "sourceType": "techcommunity"
     }
   ],
-  "summary": "Microsoft’s Azure news today centers on AI-assisted operations, data platform interoperability, and infrastructure maturity: Azure Logic Apps added **Operational Insights in the Unified Dashboard** in public preview, while Microsoft also highlighted an **SRE Agent integrated with Microsoft Teams** and GitHub’s **Copilot Fusion**, positioned as a top coding agent at lower cost. On the data side, Microsoft emphasized tighter lakehouse and governance integration with **Unity Catalog + OneLake** for **zero-copy data**, **Fabric IQ**, and **Microsoft Foundry Agents**, alongside the **general availability of Terraform support for Azure HorizonDB** and a new **v1.17.3 Terraform release**.\n\nThe remaining posts reinforced practical adoption themes: the **Logic Apps Aviators Newsletter** rounded up December 2026 integration updates, and Azure published field guidance on **Azure Virtual Desktop** design choices that materially affect deployment success in production environments."
+  "summary": "Today’s Azure posts focused on reliability and modernization across app services, storage, and hybrid operations. Microsoft highlighted guidance for diagnosing Azure Functions Blob Trigger problems, urged Azure Static Web Apps customers to move managed Functions from v3 to v4, and expanded Azure SRE Agent support to hybrid/on-premises environments for broader operational coverage.\n\nOn the infrastructure side, Azure Storage announced the public preview of Azure Elastic SAN Next Generation, emphasizing mission-critical performance and cloud-native scale for demanding workloads. Overall, the key themes were troubleshooting serverless apps, platform version upgrades, hybrid SRE automation, and higher-performance storage."
 }
