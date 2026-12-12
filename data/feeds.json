@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T18:45:32.812689+00:00",
+  "lastUpdated": "2026-12-12T10:48:15.677273+00:00",
   "totalArticles": 1074,
   "articles": [
     {
@@ -12,6 +12,72 @@
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
       "sourceType": "rss"
+    },
+    {
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "published": "2026-12-12T03:20:24+00:00",
+      "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan,...",
+      "blog": "Microsoft Security Blog",
+      "blogId": "microsoftsecurity",
+      "author": "Ron Pessner",
+      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "published": "2026-12-12T00:36:06+00:00",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "published": "2026-12-12T00:11:13+00:00",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Announcing Public Preview of VM adaptive placement",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
+      "published": "2026-12-11T22:17:04+00:00",
+      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "LavanyaK",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurecompute&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "published": "2026-12-11T21:40:18+00:00",
+      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and...",
+      "blog": "Microsoft Security Blog",
+      "blogId": "microsoftsecurity",
+      "author": "Microsoft Security Research",
+      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "2026-12-11T18:45:25+00:00",
+      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "chenjame",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoftsentinelblog&page.size=50",
+      "sourceType": "techcommunity"
     },
     {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
@@ -55,17 +121,6 @@
       "blogId": "azurearchitectureblog",
       "author": "Shweta_Rohilla",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearchitectureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
-      "published": "2026-12-11T16:39:30+00:00",
-      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "chenjame",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=microsoftsentinelblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -507,28 +562,6 @@
       "author": "mhadiputro",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "Dependabot self-hosted runners will require Docker 23+",
-      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
-      "published": "2026-12-08T22:21:55+00:00",
-      "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a… The post Dependabot self-hosted runners will require Docker 23+ appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
-    },
-    {
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-      "published": "2026-12-08T21:56:45+00:00",
-      "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit… The post Dependabot alerts now pause on inactive repositories appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "Secure your repository in two minutes with gh secure",
@@ -1895,17 +1928,6 @@
       "sourceType": "techcommunity"
     },
     {
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "published": "2026-11-25T18:09:06+00:00",
-      "summary": "The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation....",
-      "blog": "Microsoft Security Blog",
-      "blogId": "microsoftsecurity",
-      "author": "Microsoft Threat Intelligence",
-      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "sourceType": "rss"
-    },
-    {
       "title": "From inline tools to a shared Toolbox in Microsoft Foundry",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/from-inline-tools-to-a-shared-toolbox-in-microsoft-foundry/ba-p/4575475",
       "published": "2026-11-25T18:00:00+00:00",
@@ -1926,17 +1948,6 @@
       "author": "alexanderhughes",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-      "published": "2026-11-25T17:15:00+00:00",
-      "summary": "We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security appeared first on Microsoft Security Blog.",
-      "blog": "Microsoft Security Blog",
-      "blogId": "microsoftsecurity",
-      "author": "Rob Lefferts",
-      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "Visual Studio Code 1.148",
@@ -5400,17 +5411,6 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "Kazasriram",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurecompute&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Announcing Public Preview of VM adaptive placement",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "LavanyaK",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurecompute&page.size=50",
       "sourceType": "techcommunity"
     },
@@ -11816,6 +11816,5 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ],
-  "summary": "Today’s Azure posts centered on making AI agents safer, more governable, and more operationally useful: Microsoft highlighted new trusted-content capabilities in Azure Document Intelligence and Content Understanding, practical guidance for moving AI agents from ROI pilots to production value, a governed multi-agent support assistant beyond basic RAG, and an SRE agent integrated with Microsoft Teams. Security and platform resilience were also major themes, including reverse engineering Secret Blizzard’s .NET malware tools ShadowWraith and FrostyMorph, ingest-time normalization in Microsoft Sentinel via managed parsers, Azure WAF mitigation guidance for CVE-2026-105519, a 2026 push to reduce Azure DevOps PAT usage, and architecture guidance for adaptable multi-region Azure platforms."
+  ]
 }
