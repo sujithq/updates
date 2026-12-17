@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T23:37:55.082647+00:00",
+  "lastUpdated": "2026-12-17T03:38:34.852922+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -11,6 +11,17 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "published": "2026-12-17T01:09:56+00:00",
+      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -253,17 +264,6 @@
       "blogId": "kubernetes",
       "author": "Microsoft",
       "feedUrl": "https://kubernetes.io/feed.xml",
-      "sourceType": "rss"
-    },
-    {
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "published": "2026-12-15T21:59:30+00:00",
-      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -11761,5 +11761,6 @@
       "feedUrl": "https://www.letsdodevops.com/feed",
       "sourceType": "rss"
     }
-  ]
+  ],
+  "summary": "Today’s Azure-related news was light, with the main developer announcement coming from GitHub: **GitHub Copilot is now generally available in Xcode**, bringing AI coding assistance directly to Apple developers building in **Swift** and other Xcode-supported languages. The key theme is continued expansion of Microsoft’s developer AI tooling across IDEs, extending Copilot beyond Visual Studio and VS Code into the **Xcode** ecosystem for code completion, chat, and in-editor assistance."
 }
