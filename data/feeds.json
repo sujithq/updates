@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T11:58:45.273342+00:00",
+  "lastUpdated": "2026-12-17T17:31:30.457202+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -12,6 +12,94 @@
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
       "sourceType": "rss"
+    },
+    {
+      "title": "Flash Model, Frontier Results: Training a Shopping Agent with Agentic RFT on Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/flash-model-frontier-results-training-a-shopping-agent-with/ba-p/4581967",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "Authors: Shih-Yao Lin (Microsoft) and Wei He (Rakuten) TL;DR We fine-tuned MAI-Code-1.1-Flash [12], a fast, low-cost Mixture-of-Experts (MoE) model with 138B total and 5B active parameters, to work as a shopping agent. Its success rate on a public shopping benchmark went from 49% to 72.5%. That's...",
+      "blog": "Azure AI Foundry Blog",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "shihyaolin",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "link": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "published": "2026-12-17T16:46:51+00:00",
+      "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is… The post Secret risk assessments now show enterprise public leaks appeared first on The GitHub...",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+      "link": "https://azure.microsoft.com/updates?id=571509",
+      "published": "2026-12-17T16:34:18+00:00",
+      "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
+      "blog": "Azure Updates",
+      "blogId": "azureupdates",
+      "author": "Microsoft",
+      "feedUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
+      "sourceType": "rss"
+    },
+    {
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "link": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "published": "2026-12-17T16:20:31+00:00",
+      "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi… The post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "A Closed Loop Is Not Enough: The 3+2 Architecture for Agentic Network Operations",
+      "link": "https://techcommunity.microsoft.com/t5/telecommunications-media/a-closed-loop-is-not-enough-the-3-2-architecture-for-agentic/ba-p/4581654",
+      "published": "2026-12-17T15:07:44+00:00",
+      "summary": "Previously: In Part 1, I argued that autonomous networks stall before Level 4 not because decisions are inaccurate, but because the execution layer has a gap. It lacks authority, reversibility, and accountability, and that is a problem of architecture and governance rather than model performance....",
+      "blog": "Telecommunications",
+      "blogId": "telecommunications-industry-blog",
+      "author": "HiroyukiHikino",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=telecommunications-industry-blog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Enterprise approach to Hosted Agents",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/enterprise-approach-to-hosted-agents/ba-p/4582108",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary": "Abstract Enterprises can use the AI Citadel architecture to govern shared model access across teams. Foundry Hosted Agents raise a different design question: agents execute code with identities, network access, and state. Architects should align Foundry resource boundaries with the organization's...",
+      "blog": "Azure AI Foundry Blog",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "iakovgan",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "From Application Traces to Actionable Evidence",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/from-application-traces-to-actionable-evidence/ba-p/4583322",
+      "published": "2026-12-17T13:45:56+00:00",
+      "summary": "AI agents are becoming part of how teams investigate production issues. But connecting an agent to telemetry is only the first step. A distributed application can generate thousands of spans across services, dependencies, models, and tools. Giving an agent access to all those spans does not...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "KayodePrince",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureobservabilityblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Agentic ITOps in Practice: Morning CVE Checks with Azure SRE Agent",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre/ba-p/4583217",
+      "published": "2026-12-17T10:44:52+00:00",
+      "summary": "Whenever a critical CVSS 10.0 vulnerability drops overnight (like CVE-2026-125690), my morning starts with the same questions. Did we install that package on any of our Azure VMs? What about VMs that are currently stopped? And if the vendor ships separate fixes per release branch (15.84.7 for 15.x,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "yama_pan",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
+      "sourceType": "techcommunity"
     },
     {
       "title": "GitHub Copilot is now generally available in Xcode",
@@ -221,28 +309,6 @@
       "author": "Naomi Moneypenny",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "Secret scanning adds detectors for Datadog and Siemens",
-      "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-      "published": "2026-12-16T02:20:04+00:00",
-      "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
-    },
-    {
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "published": "2026-12-16T02:12:13+00:00",
-      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
@@ -2324,17 +2390,6 @@
       "sourceType": "techcommunity"
     },
     {
-      "title": "Build a multi-model video generation workflow with fal on Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/build-a-multi-model-video-generation-workflow-with-fal-on/ba-p/4573786",
-      "published": "2026-11-25T17:32:16+00:00",
-      "summary": "Building a compelling video experience rarely comes down to finding one model that does everything. Early in the creative process, you may want fast text-to-video generation to explore several directions. Once a composition is established, image-to-video can preserve the starting visual while...",
-      "blog": "Azure AI Foundry Blog",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "alexanderhughes",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "Visual Studio Code 1.148",
       "link": "https://code.visualstudio.com/updates/v1_148",
       "published": "2026-11-25T17:00:00+00:00",
@@ -2344,17 +2399,6 @@
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
       "sourceType": "rss"
-    },
-    {
-      "title": "Hosted agents in your own virtual network: five checks when the Agents page times out",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/hosted-agents-in-your-own-virtual-network-five-checks-when-the/ba-p/4575468",
-      "published": "2026-11-25T17:00:00+00:00",
-      "summary": "Over the last few weeks I have worked with several teams moving hosted agents into their own virtual network. Different industries, same five questions. This post answers each one with the commands I use to check it. Picture a financial services team running claims agents in a locked-down network....",
-      "blog": "Azure AI Foundry Blog",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "muzzimam",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
-      "sourceType": "techcommunity"
     },
     {
       "title": "Do inconsistent docs hurt AI coding agents?",
@@ -4414,17 +4458,6 @@
       "sourceType": "techcommunity"
     },
     {
-      "title": "Introducing Geo-redundancy in Azure App Service: Simplify multi-region application resilience",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-geo-redundancy-in-azure-app-service-simplify-multi/ba-p/4573896",
-      "published": "2026-11-17T20:06:43+00:00",
-      "summary": "Building resilient applications across Azure regions has traditionally required teams to deploy and maintain separate applications, coordinate application updates and configuration, and manage traffic routing and failover. While these capabilities are essential for business-critical applications,...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "apwestgarth",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "You can't code-review a prompt: redact PII in Azure Monitor logs",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/you-can-t-code-review-a-prompt-redact-pii-in-azure-monitor-logs/ba-p/4572693",
       "published": "2026-11-17T20:06:25+00:00",
@@ -5606,17 +5639,6 @@
       "link": "https://azure.microsoft.com/updates?id=578242",
       "published": "2026-11-17T20:00:32+00:00",
       "summary": "With the public preview of DocumentDB enabled by Azure Arc, you can deploy DocumentDB on supported Azure Arc-enabled Kubernetes clusters across on-premises, edge, and multicloud environments. Run MongoDB-compatible document workloads where applications an",
-      "blog": "Azure Updates",
-      "blogId": "azureupdates",
-      "author": "Microsoft",
-      "feedUrl": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
-      "sourceType": "rss"
-    },
-    {
-      "title": "[Launched] Generally Available: DocumentDB extension for VS Code",
-      "link": "https://azure.microsoft.com/updates?id=578237",
-      "published": "2026-11-17T20:00:32+00:00",
-      "summary": "DocumentDB for VS Code is now generally available. This free, open-source extension brings Azure DocumentDB and the open-source DocumentDB project into Visual Studio Code, supporting any MongoDB API-compatible workload. You can connect to Azure DocumentDB",
       "blog": "Azure Updates",
       "blogId": "azureupdates",
       "author": "Microsoft",
@@ -8537,17 +8559,6 @@
       "author": "Microsoft",
       "feedUrl": "https://kubernetes.io/feed.xml",
       "sourceType": "rss"
-    },
-    {
-      "title": "Keep the evidence: Low-cost logs with Azure Copilot Observability Agent (Generally Available)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/keep-the-evidence-low-cost-logs-with-azure-copilot-observability/ba-p/4550844",
-      "published": "2026-09-03T12:00:00+00:00",
-      "summary": "Cloud environments can generate large volumes of application, infrastructure, audit, and platform logs. Moving eligible tables to the Basic or Auxiliary table plan can help control costs while keeping the data available for search. But during an incident, teams may still need those logs to...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "yairgil",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureobservabilityblog&page.size=50",
-      "sourceType": "techcommunity"
     },
     {
       "title": "Building Safer RAG Applications on AKS with KAITO RAGEngine Guardrails",
@@ -11749,18 +11760,7 @@
       "author": "Vijay_Kumar",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "🔥Migrating VeraResearch to First-Class MCP Tool Support in Strands🔥",
-      "link": "https://www.letsdodevops.com/p/migrating-veraresearch-to-first-class",
-      "published": "2025-12-16T15:30:30+00:00",
-      "summary": "aka, let them manage the complexity",
-      "blog": "Let's do DevOps",
-      "blogId": "letsdodevops",
-      "author": "Kyler Middleton",
-      "feedUrl": "https://www.letsdodevops.com/feed",
-      "sourceType": "rss"
     }
   ],
-  "summary": "Today’s Azure-adjacent developer news is centered on **GitHub Copilot becoming generally available in Xcode**, marking a significant expansion of AI coding assistance for Apple developers. The announcement highlights **GitHub Copilot’s integration with Xcode** for code completions and developer productivity workflows, signaling continued momentum for **AI-assisted software development** across major IDEs and platforms."
+  "summary": "Today’s Azure news was dominated by enterprise AI agents and operational automation. Microsoft highlighted **agentic systems** across multiple domains: training a **shopping agent** with **Agentic RFT** in **Microsoft Foundry / Azure AI Foundry**, an **enterprise architecture for Hosted Agents**, **agentic network operations** via a new **3+2 architecture**, and **Agentic ITOps** using the **Azure SRE Agent** for tasks like morning **CVE checks**; on the observability side, Azure also emphasized turning **application traces** into actionable operational evidence.\n\nThe other major themes were platform and developer tooling updates: **Change Data Capture (CDC)** entered **public preview** for **Azure Database for PostgreSQL elastic clusters**, while GitHub announced stronger governance and developer workflow changes, including **secret risk assessments** that surface enterprise public leaks, upfront **billing visibility for Code Quality checks**, and **GitHub Copilot general availability in Xcode**."
 }
