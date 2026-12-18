@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T02:52:50.915128+00:00",
+  "lastUpdated": "2026-12-18T08:57:08.801189+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -12,6 +12,17 @@
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
       "sourceType": "rss"
+    },
+    {
+      "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/self-aware-apps-what-happens-when-your-team-can-see-the-whole/ba-p/4583473",
+      "published": "2026-12-18T04:31:29+00:00",
+      "summary": "Ask a simple question in a planning meeting: \"Which bugs made users leave our platform?\" Watch what happens. One person gets the job. They pull the churn numbers from the revenue system, then search the support tickets, then scroll through GitHub issues, then open the telemetry to see whether...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "Nir_Mashkowski",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
+      "sourceType": "techcommunity"
     },
     {
       "title": "Corrected VS Code agent counts in Copilot usage metrics",
@@ -1848,17 +1859,6 @@
       "blogId": "integrationsonazureblog",
       "author": "hcamposu",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=integrationsonazureblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
-      "published": "2026-12-02T02:19:55+00:00",
-      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "sanchitmehta",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -11761,5 +11761,6 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ]
+  ],
+  "summary": "Today’s Azure/GitHub updates center on **application observability** and **more accurate Copilot administration data**. The Azure post on **Self-Aware Apps** emphasizes end-to-end visibility across the whole application stack on **Azure**, pointing to “apps on Azure” patterns where teams can better detect issues, understand dependencies, and operate software with richer telemetry and insight.\n\nOn the GitHub side, two **Copilot** changelog updates improve reporting for enterprise admins: **VS Code agent counts were corrected in Copilot usage metrics**, and **Copilot app version data is now exposed via the usage metrics API**, giving organizations more precise tracking of adoption and client-version usage across tools."
 }
