@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T21:21:19.833422+00:00",
+  "lastUpdated": "2026-12-19T02:48:58.846266+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -44,6 +44,17 @@
       "blogId": "githubchangelog",
       "author": "Microsoft",
       "feedUrl": "https://github.blog/changelog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "published": "2026-12-18T18:30:00+00:00",
+      "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap, secret, downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problemMany popular software requires strict file...",
+      "blog": "Kubernetes Official Blog",
+      "blogId": "kubernetes",
+      "author": "Microsoft",
+      "feedUrl": "https://kubernetes.io/feed.xml",
       "sourceType": "rss"
     },
     {
@@ -111,17 +122,6 @@
       "author": "Microsoft",
       "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
-    },
-    {
-      "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/self-aware-apps-what-happens-when-your-team-can-see-the-whole/ba-p/4583473",
-      "published": "2026-12-18T04:31:29+00:00",
-      "summary": "Ask a simple question in a planning meeting: \"Which bugs made users leave our platform?\" Watch what happens. One person gets the job. They pull the churn numbers from the revenue system, then search the support tickets, then scroll through GitHub issues, then open the telemetry to see whether...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Nir_Mashkowski",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
-      "sourceType": "techcommunity"
     },
     {
       "title": "Corrected VS Code agent counts in Copilot usage metrics",
@@ -1870,6 +1870,17 @@
       "blogId": "integrationsonazureblog",
       "author": "hcamposu",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=integrationsonazureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
+      "published": "2026-12-02T02:19:55+00:00",
+      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "sanchitmehta",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -10541,17 +10552,6 @@
       "sourceType": "rss"
     },
     {
-      "title": "Kubernetes v1.36: Deprecation and removal of Service ExternalIPs",
-      "link": "https://kubernetes.io/blog/2026/05/14/kubernetes-v1-36-deprecation-and-removal-of-service-externalips/",
-      "published": "2026-05-14T18:35:00+00:00",
-      "summary": "The .spec.externalIPs field for Service was an early attempt to provide cloud-load-balancer-like functionality for non-cloud clusters. Unfortunately, the API assumes that every user in the cluster is fully trusted, and in any situation where that is not the case, it enables various security...",
-      "blog": "Kubernetes Official Blog",
-      "blogId": "kubernetes",
-      "author": "Microsoft",
-      "feedUrl": "https://kubernetes.io/feed.xml",
-      "sourceType": "rss"
-    },
-    {
       "title": "You Asked—We Answered: Inside the Agent 365 AMA",
       "link": "https://techcommunity.microsoft.com/t5/agent-365-blog/you-asked-we-answered-inside-the-agent-365-ama/ba-p/4519485",
       "published": "2026-05-13T19:19:13+00:00",
@@ -11761,6 +11761,5 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ],
-  "summary": "Today’s Azure- and GitHub-related news centered on two big themes: stronger software security and tighter AI/developer platform controls. Microsoft highlighted its cryptography modernization push with guidance on transitioning to stronger cryptography, new MDASH tooling to find crypto weaknesses in source code, and GitHub AI Scan alerts for weak and classical cryptography, while GitHub also expanded secure DevSecOps capabilities through support for custom CodeQL queries in Code Scanning and a new model that lets GitHub Apps trust Actions workflows as credentials.\n\nOn the platform side, GitHub and Azure announced several important product updates: Gemini Helium is coming to GitHub Copilot, Copilot admin controls are expanding with a separate policy for GitHub Mobile, and usage reporting now includes corrected VS Code agent counts plus app-version data in the metrics API ahead of the December 18, 2026 deprecation of some Copilot models. In Azure, Azure Databricks Private Network Gateway reached general availability for more secure private connectivity, and the Apps on Azure “Self-Aware Apps” post emphasized end-to-end application observability so teams can see the whole application in operation."
+  ]
 }
