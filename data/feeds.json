@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T03:46:20.247908+00:00",
+  "lastUpdated": "2026-12-21T13:38:58.389728+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -11,6 +11,17 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "published": "2026-12-21T08:46:08+00:00",
+      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -309,17 +320,6 @@
       "author": "damocelj",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurehighperformancecomputingblog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "published": "2026-12-17T17:45:23+00:00",
-      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "Flash Model, Frontier Results: Training a Shopping Agent with Agentic RFT on Microsoft Foundry",
@@ -11761,5 +11761,6 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ]
+  ],
+  "summary": "Today’s Azure-related update highlights GitHub code scanning automation: GitHub has introduced a **webhook for completed SARIF uploads**, allowing teams to trigger workflows as soon as static analysis results are fully processed. The key theme is tighter **DevSecOps** integration—especially for tools that emit **SARIF (Static Analysis Results Interchange Format)**—so security findings from code scanning can more easily feed into downstream alerting, compliance, or remediation pipelines."
 }
