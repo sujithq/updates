@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T22:17:55.283146+00:00",
+  "lastUpdated": "2026-12-22T04:30:14.933729+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -11,6 +11,39 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "published": "2026-12-22T02:00:00+00:00",
+      "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security Blog",
+      "blogId": "microsoftsecurity",
+      "author": "Ron Pessner",
+      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
+      "published": "2026-12-22T00:36:03+00:00",
+      "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
+      "blog": "Azure AI Foundry Blog",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "Dave_Jacobs",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Email notification fixes on github.com",
+      "link": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "published": "2026-12-21T22:29:48+00:00",
+      "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -130,7 +163,7 @@
       "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft...",
       "blog": "Microsoft Security Blog",
       "blogId": "microsoftsecurity",
-      "author": "Microsoft Security Research",
+      "author": "Andres Ramos",
       "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "sourceType": "rss"
     },
@@ -232,17 +265,6 @@
       "author": "Jerry Nixon",
       "feedUrl": "https://devblogs.microsoft.com/azure-sql/feed/",
       "sourceType": "rss"
-    },
-    {
-      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
-      "published": "2026-12-18T21:17:21+00:00",
-      "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
-      "blog": "Azure AI Foundry Blog",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Dave_Jacobs",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
-      "sourceType": "techcommunity"
     },
     {
       "title": "Announcing availability of Muse models from Meta in Microsoft Foundry",
@@ -375,17 +397,6 @@
       "author": "Nir_Mashkowski",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=appsonazureblog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "published": "2026-12-18T00:58:37+00:00",
-      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -1188,17 +1199,6 @@
       "blogId": "githubblog",
       "author": "Alexis Wales",
       "feedUrl": "https://github.blog/feed/",
-      "sourceType": "rss"
-    },
-    {
-      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-      "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-      "published": "2026-12-10T20:37:18+00:00",
-      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security...",
-      "blog": "Microsoft Security Blog",
-      "blogId": "microsoftsecurity",
-      "author": "Microsoft Security Team",
-      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "sourceType": "rss"
     },
     {
@@ -11761,5 +11761,6 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ]
+  ],
+  "summary": "Today’s Azure-related posts center on AI in both security and real-time application development. Microsoft highlighted new “agentic” defenses against ARTEX in the Microsoft Security Blog, signaling a push toward autonomous security capabilities designed to keep pace with increasingly AI-powered attacks, while the Azure AI Foundry Blog announced GPT-Live-1.2 in Microsoft Foundry, emphasizing more steerable, higher-quality real-time voice experiences for conversational AI apps.\n\nThe key themes are defensive AI and controllable generative AI: one post focuses on using AI-driven security automation to respond to advanced threats, and the other advances Azure’s model platform with a real-time voice model aimed at smarter speech interactions and finer developer control."
 }
