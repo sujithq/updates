@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T00:51:06.798696+00:00",
+  "lastUpdated": "2026-12-23T09:16:47.377196+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -11,6 +11,28 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+      "published": "2026-12-23T07:49:07+00:00",
+      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
+      "blog": "Azure Network Security",
+      "blogId": "azurenetworksecurityblog",
+      "author": "yuvalpery",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurenetworksecurityblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+      "published": "2026-12-23T02:43:08+00:00",
+      "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps. The post Defending against a critical JSON.parse vulnerability in Node.js appeared first on Microsoft Security Blog.",
+      "blog": "Microsoft Security Blog",
+      "blogId": "microsoftsecurity",
+      "author": "Himanshu Singh",
+      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "sourceType": "rss"
     },
     {
@@ -516,17 +538,6 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "saikishor",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurenetworksecurityblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
-      "published": "2026-12-17T19:33:36+00:00",
-      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "yuvalpery",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurenetworksecurityblog&page.size=50",
       "sourceType": "techcommunity"
     },
@@ -1166,17 +1177,6 @@
       "blogId": "foundryblog",
       "author": "Joshua",
       "feedUrl": "https://devblogs.microsoft.com/foundry/feed/",
-      "sourceType": "rss"
-    },
-    {
-      "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-      "published": "2026-12-11T17:00:00+00:00",
-      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to...",
-      "blog": "Microsoft Security Blog",
-      "blogId": "microsoftsecurity",
-      "author": "Microsoft Threat Intelligence",
-      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
       "sourceType": "rss"
     },
     {
@@ -11761,5 +11761,6 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ]
+  ],
+  "summary": "Today’s Azure-related posts focused on urgent mitigation guidance for two security issues: **CVE-2026-105519** and a **critical `JSON.parse` vulnerability in Node.js**. The Azure Network Security post emphasized **upgrade recommendations** plus **Azure Web Application Firewall (WAF) protections** to reduce exposure to CVE-2026-105519, while the Microsoft Security Blog detailed defensive steps for **Node.js applications**, centering on patching and hardening systems affected by the `JSON.parse` flaw."
 }
