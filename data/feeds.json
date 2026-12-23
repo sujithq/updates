@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T09:16:47.377196+00:00",
+  "lastUpdated": "2026-12-23T18:18:05.524789+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -14,6 +14,28 @@
       "sourceType": "rss"
     },
     {
+      "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
+      "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
+      "published": "2026-12-23T16:26:14+00:00",
+      "summary": "Editor’s note (November 2026): This post has been updated to reflect expanded regional availability for Azure Virtual Desktop Regional host pools, changes to the deployment scope experience in the Azure portal, and future plans to deprecate the creation of new Geographical host pools. Existing host...",
+      "blog": "Azure Virtual Desktop",
+      "blogId": "azurevirtualdesktopblog",
+      "author": "Vidya_Iyer",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurevirtualdesktopblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
+      "title": "Onboarding Applications to Azure at Scale",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/onboarding-applications-to-azure-at-scale/ba-p/4584160",
+      "published": "2026-12-23T09:45:51+00:00",
+      "summary": "The problem: every new application is a ticket queue In most enterprises, the Azure platform is in good shape. The management groups, policies, hub networking and identity foundation are already in place. The bottleneck shows up later, when application teams start arriving. Each new application...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "AbhishekShaw",
+      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
+      "sourceType": "techcommunity"
+    },
+    {
       "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
       "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
       "published": "2026-12-23T07:49:07+00:00",
@@ -23,6 +45,17 @@
       "author": "yuvalpery",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurenetworksecurityblog&page.size=50",
       "sourceType": "techcommunity"
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "published": "2026-12-23T03:35:12+00:00",
+      "summary": "Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first...",
+      "blog": "Microsoft Security Blog",
+      "blogId": "microsoftsecurity",
+      "author": "Vaibhav Krishna",
+      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "sourceType": "rss"
     },
     {
       "title": "Defending against a critical JSON.parse vulnerability in Node.js",
@@ -1156,17 +1189,6 @@
       "author": "LavanyaK",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurecompute&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-      "published": "2026-12-11T21:40:18+00:00",
-      "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and...",
-      "blog": "Microsoft Security Blog",
-      "blogId": "microsoftsecurity",
-      "author": "Microsoft Security Research",
-      "feedUrl": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
@@ -6471,17 +6493,6 @@
       "sourceType": "techcommunity"
     },
     {
-      "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
-      "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
-      "published": "2026-11-13T21:05:09+00:00",
-      "summary": "Editor’s note (November 2026): This post has been updated to reflect expanded regional availability for Azure Virtual Desktop Regional host pools, changes to the deployment scope experience in the Azure portal, and future plans to deprecate the creation of new Geographical host pools. Existing host...",
-      "blog": "Azure Virtual Desktop",
-      "blogId": "azurevirtualdesktopblog",
-      "author": "Vidya_Iyer",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurevirtualdesktopblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
       "title": "What’s new in the Azure Resource Manager MCP server at Ignite 2026",
       "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/what-s-new-in-the-azure-resource-manager-mcp-server-at-ignite/ba-p/4571824",
       "published": "2026-11-13T18:30:14+00:00",
@@ -6567,17 +6578,6 @@
       "blogId": "azurearcblog",
       "author": "Carlos_Mayol",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azurearcblog&page.size=50",
-      "sourceType": "techcommunity"
-    },
-    {
-      "title": "Join Intel and Microsoft at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/join-intel-and-microsoft-at-ignite-2026/ba-p/4571739",
-      "published": "2026-11-12T17:12:16+00:00",
-      "summary": "At Microsoft Ignite 2026, Intel and Microsoft are coming together to showcase ideas, experts, and real-world impact. Join us to connect with industry leaders and step inside Intel Foundry, explore sovereign cloud and confidential computing, discover security ecosystem innovations, and see how edge...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Thomas Wicker",
-      "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azureinfrastructureblog&page.size=50",
       "sourceType": "techcommunity"
     },
     {
@@ -11762,5 +11762,5 @@
       "sourceType": "techcommunity"
     }
   ],
-  "summary": "Today’s Azure-related posts focused on urgent mitigation guidance for two security issues: **CVE-2026-105519** and a **critical `JSON.parse` vulnerability in Node.js**. The Azure Network Security post emphasized **upgrade recommendations** plus **Azure Web Application Firewall (WAF) protections** to reduce exposure to CVE-2026-105519, while the Microsoft Security Blog detailed defensive steps for **Node.js applications**, centering on patching and hardening systems affected by the `JSON.parse` flaw."
+  "summary": "Microsoft’s latest Azure posts center on resilience, large-scale cloud adoption, and urgent security hardening. Key announcements include general availability of regional resiliency for Azure Virtual Desktop, guidance for onboarding applications to Azure at scale, and mitigations for CVE-2026-105519 using Azure Web Application Firewall, alongside a Microsoft Security warning that Storm-3429 is abusing Azure-hosted OAuth applications, Ivanti integration credentials, Microsoft Graph, and mailbox access techniques for reconnaissance and compromise.\n\nSecurity is the other dominant theme: Microsoft published defense guidance for a critical Node.js `JSON.parse` vulnerability and detailed how Storm-3429 leverages adversary-in-the-middle tactics and authentication artifacts to target cloud-connected environments. Overall, the posts emphasize building more fault-tolerant Azure deployments while tightening defenses across Azure WAF, Node.js workloads, Microsoft Graph integrations, and identity-linked enterprise apps."
 }
