@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T17:01:16.542242+00:00",
+  "lastUpdated": "2026-12-26T21:08:26.193552+00:00",
   "totalArticles": 1069,
   "articles": [
     {
@@ -11,6 +11,17 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "link": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "published": "2026-12-26T20:43:11+00:00",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "blog": "GitHub Changelog",
+      "blogId": "githubchangelog",
+      "author": "Microsoft",
+      "feedUrl": "https://github.blog/changelog/feed/",
       "sourceType": "rss"
     },
     {
@@ -452,17 +463,6 @@
       "author": "MaheshBalachandran",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azure-ai-foundry-blog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "published": "2026-12-18T19:18:01+00:00",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Changelog",
-      "blogId": "githubchangelog",
-      "author": "Microsoft",
-      "feedUrl": "https://github.blog/changelog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
@@ -11761,5 +11761,6 @@
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=modernizationbestpracticesblog&page.size=50",
       "sourceType": "techcommunity"
     }
-  ]
+  ],
+  "summary": "Today’s Azure-adjacent developer news was minimal, with the main notable update coming from the GitHub ecosystem: **secret scanning** added new detectors for credentials and tokens associated with **Anthropic** and **Baseten**. The announcement highlights continued expansion of GitHub’s security tooling to catch exposed secrets earlier, especially for teams building with **AI/LLM platforms** and model-serving infrastructure."
 }
