@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-29T14:03:54.054345+00:00",
-  "totalArticles": 1069,
+  "lastUpdated": "2026-12-29T21:38:59.503135+00:00",
+  "totalArticles": 1070,
   "articles": [
     {
       "title": "Visual Studio Code 1.152 (Insiders)",
@@ -11,6 +11,28 @@
       "blogId": "vscode",
       "author": "Visual Studio Code Team",
       "feedUrl": "https://code.visualstudio.com/feed.xml",
+      "sourceType": "rss"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "published": "2026-12-29T16:00:00+00:00",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub...",
+      "blog": "GitHub Blog",
+      "blogId": "githubblog",
+      "author": "Pamela Fox",
+      "feedUrl": "https://github.blog/feed/",
+      "sourceType": "rss"
+    },
+    {
+      "title": "AI is a career guillotine we’re building together",
+      "link": "https://www.letsdodevops.com/p/ive-been-asked-to-build-a-guillotine",
+      "published": "2026-12-29T15:20:38+00:00",
+      "summary": "aka, automate your own career demise",
+      "blog": "Let's do DevOps",
+      "blogId": "letsdodevops",
+      "author": "Kyler Middleton",
+      "feedUrl": "https://www.letsdodevops.com/feed",
       "sourceType": "rss"
     },
     {
@@ -1431,17 +1453,6 @@
       "author": "JayanthJanardhan",
       "feedUrl": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=azuredevcommunityblog&page.size=50",
       "sourceType": "techcommunity"
-    },
-    {
-      "title": "GitHub availability report: November 2026",
-      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "published": "2026-12-10T01:36:41+00:00",
-      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
-      "blog": "GitHub Blog",
-      "blogId": "githubblog",
-      "author": "Jakub Oleksy",
-      "feedUrl": "https://github.blog/feed/",
-      "sourceType": "rss"
     },
     {
       "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
@@ -7827,7 +7838,7 @@
       "title": "[Launched] Generally Available: IPv6 support for Application Gateway WAF",
       "link": "https://azure.microsoft.com/updates?id=573861",
       "published": "2026-10-05T17:41:41+00:00",
-      "summary": "Pv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use",
+      "summary": "IPv6 support for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF inspects and enforces policy on IPv6 traffic in dual-stack Application Gateway v2 deployments, so you can adopt IPv6 with the same protection you use",
       "blog": "Azure Updates",
       "blogId": "azureupdates",
       "author": "Microsoft",
@@ -11762,5 +11773,5 @@
       "sourceType": "techcommunity"
     }
   ],
-  "summary": "Today’s Azure blog coverage focused on moving AI from experimentation to real-world deployment: the Azure Infrastructure post, repeated three times in your list, emphasizes helping partners take AI ideas from pilot projects into production systems that customers actually use. It highlights production-readiness themes around Azure infrastructure for AI workloads, rather than a brand-new product launch.\n\nThe other key announcement is in Apps on Azure: Microsoft released a release candidate for the Azure Functions CLI and is asking developers to validate it before general availability. That signals near-term improvements for Azure Functions developer tooling and local/serverless app workflows, with the CLI specifically called out as the technology to test."
+  "summary": "Today’s Azure-related posts were dominated by one theme: moving AI from experimentation to real-world deployment. The Azure Infrastructure post, repeated three times in your list, focused on taking partner AI ideas from pilot to production so customers actually use them, while broader commentary from GitHub’s Niels Provos and Let’s do DevOps examined AI’s risks through topics like bcrypt, honeypots, AI agents, failure modeling, and the workforce impact of automation.\n\nThe clearest product announcement was in Apps on Azure: the Azure Functions CLI release candidate is now available for validation, signaling near-term tooling updates for developers building serverless apps on Azure Functions. Overall, the day’s mix combined practical Azure platform progress with cautionary discussion about building and deploying AI systems responsibly."
 }
